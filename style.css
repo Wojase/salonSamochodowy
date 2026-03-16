@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+header {
+    width: 100%;
+    height: 350px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 3.5rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.btn{
+    padding: .5rem 1rem;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-primary{
+    background: #e50914;
+    color: #fff;
+    font-weight: 600;
+    transition: 250ms all ease;
+
+    &:hover{
+        background: #c20912;
+        scale: .98;
+    }
+}
+
+nav {
+    background-color: #0a0a0a;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #e50914;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+}
+
+nav a:hover, nav a.active {
+    color: #e50914;
+    background: rgba(229, 9, 20, 0.1);
+}
+
+main {
+    flex: 1;
+    width: 95%;
+    max-width: 1400px;
+    margin: 40px auto;
+}
+
+.layout-3-cols {
+    display: flex;
+    gap: 30px;
+}
+
+.layout-1-col {
+    display: flex;
+    flex-direction: column;
+}
+
+aside {
+    flex: 1;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    border-top: 4px solid #e50914;
+}
+
+section.content {
+    flex: 2.5;
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+aside ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+aside ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+aside ul li:hover {
+    color: #e50914;
+}
+
+h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e50914;
+    display: inline-block;
+    padding-bottom: 5px;
+    font-size: 2.2rem;
+}
+
+h3 {
+    color: #e50914;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+
+p, footer a {
+    line-height: 1.7;
+    color: #cccccc;
+    text-decoration: none;
+    transition: .3s all ease;
+}
+
+footer a:hover{
+    color: #e50914;
+}
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+/* OLD */
+/* .car-card {
+    width: 260px;
+    background: #2a2a2a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.car-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(229, 9, 20, 0.3);
+}
+
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 20px 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    gap: .5rem;
+}
+
+.car-info h4 {
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+.car-info span {
+    color: #e50914;
+    font-weight: 700;
+    font-size: 1.2rem;
+} */
+
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.contact-details, .contact-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: #fff;
+    transition: border-color 0.3s ease;
+    resize: none;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: #e50914;
+}
+
+.contact-form button {
+    background: #e50914;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background: #b80710;
+}
+
+footer {
+    background-color: #0a0a0a;
+    color: #555;
+    padding: 25px;
+    text-align: center;
+    margin-top: auto;
+    border-top: 1px solid #1a1a1a;
+}
+
+@media (max-width: 850px) {
+    .layout-3-cols {
+        flex-direction: column;
+    }
+    header {
+        height: 250px;
+    }
+    header h1 {
+        font-size: 2.2rem;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    nav a {
+        width: 100%;
+        text-align: center;
+        display: block;
+    }
+}
+
+.car-card-2 {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+
+    img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+    }
+
+    .car-info-2 {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: rgba(68, 68, 68, 0.9);
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: .5rem;
+        color: white;
+        
+        opacity: 0;
+        transform: translateY(20px); 
+        transition: all 0.3s ease-out;
+        pointer-events: none;
+    }
+
+    &:hover {
+        img {
+            transform: scale(1.1);
+        }
+
+        .car-info-2 {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+    }
+}
